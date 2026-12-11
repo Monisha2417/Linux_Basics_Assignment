@@ -1,3 +1,3 @@
 # Linux Basics Assignment
 
-GitHub repository: <PASTE YOUR LINK HERE>
+GitHub repository: <https://github.com/Monisha2417/Linux_Basics_Assignment>
